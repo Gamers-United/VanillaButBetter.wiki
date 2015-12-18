@@ -40,9 +40,9 @@ Mouse Tweaks -
 
 Tinkers Construct -         
 
-Translocator -          
+Translocator -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)          
 
-WR-CBE -            
+WR-CBE -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)            
 
 Minecraft Multipart Plugin -     
            
