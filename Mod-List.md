@@ -4,11 +4,11 @@ CodeChickenCore -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/ma
 
 Not Enough Items -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)    
 
-Lucky Blocks -   
+Lucky Blocks -PlayerInDistress [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292247-lucky-block-mod-drops-items-spawns-mobs-structures)
 
-BilboCraft -   
+BilboCraft -Joseph “Nuchaz” Sinclair [WEBSITE](http://www.bibliocraftmod.com/)   
 
-Buildcraft -   
+Buildcraft -SpaceToad [WEBSITE](http://www.mod-buildcraft.com/)
 
 Chicken Chunks -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)    
 
