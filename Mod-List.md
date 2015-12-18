@@ -1,8 +1,8 @@
 Current Mod List is as follows:
 
-CodeChickenCore -   
+CodeChickenCore -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)
 
-Not Enough Items -    
+Not Enough Items -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)    
 
 Lucky Blocks -   
 
@@ -10,7 +10,7 @@ BilboCraft -
 
 Buildcraft -   
 
-Chicken Chunks -    
+Chicken Chunks -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)    
 
 Baubles -          
 
@@ -22,7 +22,7 @@ Chisel 2 -
 
 Dynamic Lights -     
 
-EnderStorage -     
+EnderStorage -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)     
 
 Extra Utilities -   
 
