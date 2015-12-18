@@ -12,19 +12,19 @@ Buildcraft -SpaceToad [WEBSITE](http://www.mod-buildcraft.com/)
 
 Chicken Chunks -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)    
 
-Baubles -          
+Baubles -Anazor [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1294623-baubles-1-1-2-0-updated-2015-12-16)          
 
-Thaumcraft -      
+Thaumcraft - Anazor [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292130-thaumcraft-5-0-3-updated-2015-11-9)      
 
-Forge Multipart -   
+Forge Multipart -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)    
 
-Chisel 2 -        
+Chisel 2 -TheCricket26 [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2254671-chisel-2-2-5-1)        
 
-Dynamic Lights -     
+Dynamic Lights -AtomicStyker [WEBSITE](http://atomicstryker.net/dynamiclights.php)     
 
 EnderStorage -chicken_bones [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)     
 
-Extra Utilities -   
+Extra Utilities -RWTema [WEBSITE](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/1443963-extra-utilities-v1-1-0k)  
 
 Hopper Ducts -    
 
